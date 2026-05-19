@@ -1,0 +1,93 @@
+{
+	"agentName": "Document_Comparison_Agent",
+	"secretName": "doc_comparison",
+	"owner_mail": "deepak.v@quadranttechnologies.com",
+	"ownerName": "Deepak Vemula",
+	"departName": "Engineering",
+	"managerName": "Ananda Dey",
+	"agent_summary": "The Document Comparison Tool is an AI-powered application that analyzes and compares differences between document versions using Azure OpenAI. It provides semantic analysis, risk assessment, visual diff highlighting, and comprehensive change tracking with a user-friendly web-based interface.",
+	"agentUsageInstruction": "Access the web dashboard to upload two document versions (PDF, DOCX, or TXT), configure Azure OpenAI settings, and initiate comparison. The application will analyze differences, assess risk levels, highlight changes visually, and provide detailed reports of modifications with filtering capabilities by change type or risk level.",
+	"github_repository": "https://github.com/Deepak-vem/Document-Comparison.git",
+	"capabilities": [
+		"Smart Document Comparison",
+		"AI-Powered Semantic Analysis",
+		"Multi-Format Document Support (PDF, DOCX, TXT)",
+		"Visual Diff Highlighting",
+		"Risk Assessment (High/Medium/Low)",
+		"Change Filtering and Categorization",
+		"Export Reports and Documents",
+		"Multiple View Modes (Unified, Original, Updated)"
+	],
+	"workflow": [
+		{"step": 1, "action": "Upload first document version (source document)"},
+		{"step": 2, "action": "Upload second document version (comparison document)"},
+		{"step": 3, "action": "Configure Azure OpenAI connection settings"},
+		{"step": 4, "action": "Extract and parse text from both documents"},
+		{"step": 5, "action": "Send documents to Azure OpenAI for semantic analysis"},
+		{"step": 6, "action": "Identify and categorize changes (additions, deletions, modifications)"},
+		{"step": 7, "action": "Assess risk level for each change based on impact"},
+		{"step": 8, "action": "Generate visual diff report with highlighted changes and export options"}
+	],
+	"technology": [
+		"Python 3.11+",
+		"FastAPI 0.104+",
+		"React 18.2",
+		"Material UI (MUI) 5.15+",
+		"Azure OpenAI (GPT-4)",
+		"SQLite Database",
+		"PyPDF2",
+		"python-docx",
+		"Axios HTTP Client",
+		"Zustand State Management"
+	],
+	"Solution_areas": [
+		"Document Management",
+		"Version Control & Comparison",
+		"Legal Document Review",
+		"Contract Management",
+		"Compliance & Audit",
+		"Change Impact Analysis"
+	],
+	"problem_statement": "Comparing document versions manually is tedious, error-prone, and time-consuming. Organizations struggle to identify critical changes, assess their impact, and track modifications across different document versions, especially in legal, compliance, and contract management workflows.",
+	"solution": "AI-powered document comparison system leveraging Azure OpenAI for semantic analysis, providing automated difference detection, risk assessment, visual diff highlighting, and comprehensive change reports with intuitive filtering and export capabilities.",
+	"documents": [
+		{
+			"title": "README - Complete Project Documentation",
+			"sharepoint_url": "https://netorgft1145305.sharepoint.com/:t:/r/sites/AzureCloudPractice/Shared%20Documents/General/Internal/AI%20-%20Practice/Projects/Accelerators%20%26%20Solutions/Cerebricks/Document_Comparison_Agent/README.md?csf=1&web=1&e=qSys04"
+		},
+		{
+			"title": "Quick Start Guide",
+			"sharepoint_url": "https://netorgft1145305.sharepoint.com/:t:/r/sites/AzureCloudPractice/Shared%20Documents/General/Internal/AI%20-%20Practice/Projects/Accelerators%20%26%20Solutions/Cerebricks/Document_Comparison_Agent/QUICK_START_GUIDE.md?csf=1&web=1&e=VPVY3O"
+		},
+		{ 
+			"title": "Configuration Guide",
+			"sharepoint_url": "https://netorgft1145305.sharepoint.com/:t:/r/sites/AzureCloudPractice/Shared%20Documents/General/Internal/AI%20-%20Practice/Projects/Accelerators%20%26%20Solutions/Cerebricks/Document_Comparison_Agent/CONFIGURATION_GUIDE.md?csf=1&web=1&e=C9wQJc"
+		},
+		{
+			"title": "API Documentation",
+			"sharepoint_url": "https://netorgft1145305.sharepoint.com/:t:/r/sites/AzureCloudPractice/Shared%20Documents/General/Internal/AI%20-%20Practice/Projects/Accelerators%20%26%20Solutions/Cerebricks/Document_Comparison_Agent/API_DOCUMENTATION.md?csf=1&web=1&e=4mUIba"
+		}
+	],
+	"benefits": [
+		"85% reduction in document comparison time",
+		"Automated detection of critical changes and risk assessment",
+		"Clear visual representation of document differences",
+		"Multi-format support (PDF, DOCX, TXT)",
+		"Detailed audit trails and exportable comparison reports",
+		"Semantic understanding using Azure OpenAI for context-aware analysis"
+	],
+	"videos": [
+		{
+			"title": "Document Comparison Tool - ppt",
+			"url": "https://netorgft1145305.sharepoint.com/:p:/r/sites/AzureCloudPractice/Shared%20Documents/General/Internal/AI%20-%20Practice/Projects/Accelerators%20%26%20Solutions/Cerebricks/Document_Comparison/document%20comprassion.pptx?d=w42dd1d566f8d4162a84a77de959cbfe1&csf=1&web=1&e=iDUAxR",
+			"duration_seconds": 480,
+			"order": 1
+		},
+		{
+			"title": "Document Comparison Tool - video presentation",
+			"url": "https://netorgft1145305.sharepoint.com/:v:/r/sites/AzureCloudPractice/Shared%20Documents/General/Internal/AI%20-%20Practice/Projects/Accelerators%20%26%20Solutions/Cerebricks/Document_Comparison/Document%20comparison.mp4?csf=1&web=1&e=5tbEA7",
+			"duration_seconds": 600,
+			"order": 2
+		}
+	]
+}
